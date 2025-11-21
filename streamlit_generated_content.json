@@ -1,0 +1,13 @@
+{
+  "script": "[HOOK] Quick Python Tutorial — here's the quick idea to get you hooked.\n\n[MAIN CONTENT] Here's the main point about Quick Python Tutorial. Explain the key tip in simple, actionable steps in one short sentence.\n\n[CTA] Like, follow, and check the link for more.",
+  "thumbnail_url": "https://api.dicebear.com/7.x/shapes/svg?seed=5880&size=1280&scale=80&backgroundColor=random",
+  "post_time": "20:00",
+  "post_day": "Tomorrow",
+  "metadata": {
+    "video_topic": "Quick Python Tutorial",
+    "script_tone": "casual",
+    "thumbnail_style": "minimalistic",
+    "timezone": "UTC",
+    "generated_at": "2025-11-19T12:48:54.034716"
+  }
+}
